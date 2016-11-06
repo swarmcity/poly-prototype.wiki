@@ -1,4 +1,6 @@
 MVP 0.1
+Due by December 12, 2016 
+
 We're on Livenet Ethereum
 * Create a new account 
 * Backup the account by downloading the encrypted wallet in json format 
